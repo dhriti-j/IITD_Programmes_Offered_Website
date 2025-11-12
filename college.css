@@ -1,0 +1,57 @@
+h1{
+    background-color: red;
+    height: 40px;
+    color: white;
+    text-shadow: 1px 1px 1px gray;
+    text-align: center;
+}
+
+h2{
+    color: rgb(255, 0, 0) ;
+    background-color: black;
+    text-shadow: 1px 1px 1px rgb(152, 0, 0);
+    height: 30px;
+    border: 0.5px solid;
+    text-align: center;
+}
+h3{
+    color: red;
+    text-shadow: 0.5px 0.5px black;
+}
+.desc{
+    color: black;
+}
+
+
+
+li{
+    color: white;
+}
+
+.form{
+    background-color: rgb(255, 174, 174);
+    color: black;
+}
+
+input{
+    background-color: gray;
+    color: white;
+}
+
+select{
+    background-color: gray;
+    color: white;
+}
+
+button{
+    background-color: black;
+    color: white;
+}
+
+iframe{
+    background-color: rgb(255, 168, 168);
+    
+}
+body{
+    background-color: gray;
+}
